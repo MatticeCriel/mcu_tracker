@@ -1,0 +1,15 @@
+MARVEL MCU TRACKER — INSTALLATIE OP IPHONE
+
+Inhoud:
+- index.html: de app
+- manifest.webmanifest + sw.js + iconen: installatie/offlinebestanden voor een PWA
+- Je bestaande Excel-kijklijst is ingebouwd, inclusief de drie reeds bekeken titels.
+
+BELANGRIJK:
+Een echte 'Zet op beginscherm'-PWA met service worker moet eerst via een HTTPS-webadres geopend worden.
+Upload de volledige inhoud van deze map naar een HTTPS-host (bijvoorbeeld GitHub Pages).
+Open daarna de URL in Safari > Deel > Zet op beginscherm.
+Open de app één keer met internet; daarna kan de app-shell offline werken.
+Je kijkstatus wordt lokaal op het toestel opgeslagen. Gebruik Instellingen > Exporteer reservekopie om je voortgang veilig te stellen.
+
+De losse MCU_Tracker_iPhone.html werkt ook offline als lokaal HTML-bestand in een browser, maar biedt niet dezelfde betrouwbare PWA-installatie/offline-cache.
